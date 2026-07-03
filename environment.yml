@@ -1,0 +1,9 @@
+name: helper
+channels:
+  - conda-forge
+dependencies:
+  - python=3.12
+  - matplotlib
+  - numpy
+  - scipy=1.17
+  - h5py
