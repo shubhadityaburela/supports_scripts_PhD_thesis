@@ -1,9 +1,3 @@
-# Tensor_Decomposition
-
-Small collection of example scripts demonstrating tensor decomposition approach.
-
----
-
 ## Step 1: Install Docker
 
 Docker provides the virtual environment that runs the code.
